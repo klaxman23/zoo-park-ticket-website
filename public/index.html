@@ -1,0 +1,203 @@
+<!-- ...existing code... -->
+<p>Discover a world of wildlife! Book your tickets and enjoy a fun-filled day with family and friends.</p>
+<a href="booking.html" class="book-btn">Book Entry Ticket</a>
+<!-- ...existing code... -->
+
+<style>
+/* ...existing styles... */
+.book-btn {
+    display: inline-block;
+    padding: 12px 28px;
+    background-color: #388e3c;
+    color: #fff;
+    font-size: 1.1em;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-bottom: 24px;
+    transition: background 0.2s;
+}
+.book-btn:hover {
+    background-color: #2e7031;
+}
+/* ...existing styles... */
+</style>
+<!-- ...existing code... --><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoo Park Ticket Website</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #e0f7fa 0%, #fffde4 100%);
+        }
+        #root {
+            max-width: 900px;
+            margin: 30px auto;
+            padding: 30px;
+            background-color: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+        }
+        .header-image {
+            width: 100%;
+            border-radius: 12px;
+            margin-bottom: 24px;
+            object-fit: cover;
+            height: 260px;
+        }
+        h1 {
+            color: #388e3c;
+            margin-bottom: 10px;
+        }
+        p {
+            font-size: 1.15em;
+            color: #555;
+            margin-bottom: 24px;
+        }
+        .animal-gallery {
+            display: flex;
+            gap: 18px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .animal-card {
+            background: #f9fbe7;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(56,142,60,0.08);
+            width: 210px;
+            text-align: center;
+            padding: 16px 10px 10px 10px;
+            margin-bottom: 18px;
+            transition: transform 0.2s;
+        }
+        .animal-card:hover {
+            transform: translateY(-4px) scale(1.03);
+        }
+        .animal-image {
+            width: 100%;
+            height: 120px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+        .animal-name {
+            font-weight: bold;
+            color: #388e3c;
+            margin-bottom: 4px;
+        }
+        .animal-desc {
+            font-size: 0.95em;
+            color: #666;
+        }
+        @media (max-width: 600px) {
+            #root { padding: 10px; }
+            .animal-gallery { gap: 10px; }
+            .animal-card { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+    <div id="root">
+        <!-- Header Zoo Park Image -->
+        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=900&q=80" alt="Zoo Park" class="header-image">
+        <h1>Welcome to the Zoo Park!</h1>
+        <p>Discover a world of wildlife! Book your tickets and enjoy a fun-filled day with family and friends.</p>
+        
+        <!-- Animal Images Gallery -->
+        <div class="animal-gallery">
+            <div class="animal-card">
+                <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?auto=format&fit=crop&w=400&q=80" alt="Elephant" class="animal-image">
+                <div class="animal-name">Elephant</div>
+                <div class="animal-desc">Gentle giants roaming the savannah.</div>
+            </div>
+            <div class="animal-card">
+                <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=400&q=80" alt="Tiger" class="animal-image">
+                <div class="animal-name">Tiger</div>
+                <div class="animal-desc">Majestic stripes and powerful presence.</div>
+            </div>
+            <div class="animal-card">
+                <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=400&q=80" alt="Giraffe" class="animal-image">
+                <div class="animal-name">Giraffe</div>
+                <div class="animal-desc">Tallest animal with a long neck.</div>
+            </div>
+            <div class="animal-card">
+                <img src="https://images.unsplash.com/photo-1518717758536-85ae29035b6d?auto=format&fit=crop&w=400&q=80" alt="Zebra" class="animal-image">
+                <div class="animal-name">Zebra</div>
+                <div class="animal-desc">Black and white stripes in harmony.</div>
+            </div>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Zoo Park Tickets</title>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body { font-family: 'Segoe UI', Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 0; }
+        #booking-root {
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 30px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 4px 24px rgba(0,0,0,0.12);
+        }
+        h2 { color: #388e3c; margin-bottom: 18px; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 24px;
+        }
+        th, td {
+            padding: 12px;
+            border-bottom: 1px solid #e0e0e0;
+            text-align: left;
+        }
+        th { background: #f9fbe7; }
+        .back-link {
+            display: inline-block;
+            color: #388e3c;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div id="booking-root">
+        <h2>Zoo Park Ticket Details</h2>
+        <table>
+            <tr>
+                <th>Category</th>
+                <th>Price</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>Adult</td>
+                <td>₹300</td>
+                <td>Age 18 and above</td>
+            </tr>
+            <tr>
+                <td>Child</td>
+                <td>₹150</td>
+                <td>Age 5 to 17</td>
+            </tr>
+            <tr>
+                <td>Senior Citizen</td>
+                <td>₹200</td>
+                <td>Age 60 and above</td>
+            </tr>
+        </table>
+        <a href="index.html" class="back-link">&larr; Back to Home</a>
+    </div>
+</body>
+</html>
